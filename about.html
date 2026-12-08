@@ -43,13 +43,13 @@
                 <h2> North </h2>
                 <div class="birds">
                     <div class="bird-card">
-                    <img src="images/blue-macaw-photo.jpg" alt="Blue Macaw Picture">
+                    <img src="images/blue-macaw-photo.jpg" alt="Blue Macaw Picture" onclick="expand(this)">
                     <p> Blue Macaw</p>
                     <p class="scientific-name"> Anodorhynchus hyacinthinus</p>
                 </div>
 
                 <div class="bird-card">
-                    <img src="images/harpy-photo.jpg" alt="Harpy Picture">
+                    <img src="images/harpy-photo.jpg" alt="Harpy Picture" onclick="expand(this)">
                     <p> Harpy</p>
                     <p class="scientific-name"> Harpia harpyja</p>
                 </div>
@@ -61,13 +61,13 @@
                 <h2> Northeast</h2>
                 <div class="birds">
                     <div class="bird-card">
-                    <img src="images/caracara-photo.jpg" alt="Caracara Picture">
+                    <img src="images/caracara-photo.jpg" alt="Caracara Picture" onclick="expand(this)">
                     <p> Caracara</p>
                     <p class="scientific-name"> Caracara plancus</p>
                     </div>
 
                     <div class="bird-card">
-                    <img src="images/red-hummingbird-photo.jpg" alt="Red Throated Hummingbird Picture">
+                    <img src="images/red-hummingbird-photo.jpg" alt="Red Throated Hummingbird Picture" onclick="expand(this)">
                     <p> Red-throated Hummingbird</p>
                     <p class="scientific-name"> Augastes lumachella</p>
                     </div>
@@ -78,13 +78,13 @@
                 <h2> Southeast</h2>
                 <div class="birds">
                     <div class="bird-card">
-                    <img src="images/black-toucan-photo.jpg" alt=" Black-billed Toucan Picture">
+                    <img src="images/black-toucan-photo.jpg" alt=" Black-billed Toucan Picture" onclick="expand(this)">
                     <p> Black-billed Toucan </p>
                     <p class="scientific-name">Ramphastos vitellinus</p>
                     </div>
 
                     <div class="bird-card">
-                    <img src="images/seriema-photo.jpg" alt=" Seriema Picture">
+                    <img src="images/seriema-photo.jpg" alt=" Seriema Picture" onclick="expand(this)">
                     <p> Seriema </p>
                     <p class="scientific-name">Cariama cristata </p>
                     </div>
@@ -95,13 +95,13 @@
                 <h2> Central-West</h2>
                 <div class="birds">
                     <div class="bird-card">
-                    <img src="images/jabiru-photo.jpg" alt=" Jabiru Picture">
+                    <img src="images/jabiru-photo.jpg" alt=" Jabiru Picture" onclick="expand(this)">
                     <p> Jabiru </p>
                     <p class="scientific-name">Jabiru mycteria</p>
                     </div>
 
                     <div class="bird-card">
-                    <img src="images/buff-ibis-photo.jpg" alt=" Buff-necked Ibis Picture">
+                    <img src="images/buff-ibis-photo.jpg" alt=" Buff-necked Ibis Picture" onclick="expand(this)">
                     <p> Buff-necked Ibis </p>
                     <p class="scientific-name"> Theristicus caudatus </p>
                     </div>
@@ -112,22 +112,28 @@
                 <h2> South</h2>
                 <div class="birds">
                     <div class="bird-card">
-                    <img src="images/southern-lapwing-photo.jpg" alt="Southern Lapwing Picture">
+                    <img src="images/southern-lapwing-photo.jpg" alt="Southern Lapwing Picture" onclick="expand(this)">
                     <p> Southern Lapwing </p>
                     <p class="scientific-name">Vanellus chilensis</p>
                     </div>
 
                     <div class="bird-card">
-                    <img src="images/azure-jay-photo.jpg" alt="Azure Jay Picture">
+                    <img src="images/azure-jay-photo.jpg" alt="Azure Jay Picture" onclick="expand(this)">
                     <p> Azure Jay </p>
                     <p class="scientific-name"> Cyanocorax caeruleus </p>
                     </div>
                 </div>
             </div>
 
+            <div id="img-click" onclick="closeImg()">
+                <img id="expanded">
+            </div>
+
 
         </main>
 
         <footer><p>&copy; 2026 Bird Catalogue &ndash; Brazil </p></footer>
+
+        <script src="script.js"></script>
         
     </body>
